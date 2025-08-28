@@ -12,4 +12,6 @@ To run:
 bun run index.ts
 ```
 
-This project was created using `bun init` in bun v1.2.21. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+This will start the Bullhorn Refresher cron job and start a webserver on your specified port.
+
+If this works, you can make API queries into your webserver and pass in the STATIC_TOKEN variable as a Bearer token.
